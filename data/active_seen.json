@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T10:08:00.628486+00:00",
-  "count": 16,
+  "updated_at": "2026-12-30T19:50:08.847651+00:00",
+  "count": 31,
   "entries": {
     "https://github.com/NousResearch/hermes-agent": "2026-12-30T10:08:00.628486+00:00",
     "https://github.com/heygen-com/hyperframes": "2026-12-30T10:08:00.628486+00:00",
@@ -18,6 +18,21 @@
     "https://youtube.com/watch?v=uBql_pSw8q8": "2026-12-30T10:08:00.628486+00:00",
     "https://youtube.com/watch?v=a40aNSnpexI": "2026-12-30T10:08:00.628486+00:00",
     "https://youtube.com/watch?v=yOYZ9heWHWs": "2026-12-30T10:08:00.628486+00:00",
-    "https://github.com/paperclipai/paperclip": "2026-12-30T10:08:00.628486+00:00"
+    "https://github.com/paperclipai/paperclip": "2026-12-30T10:08:00.628486+00:00",
+    "https://github.com/n8n-io/n8n": "2026-12-30T19:50:08.847651+00:00",
+    "https://github.com/milind-soni/OpenMausBot": "2026-12-30T19:50:08.847651+00:00",
+    "https://github.com/tangency-labs/solidcraft": "2026-12-30T19:50:08.847651+00:00",
+    "https://anthropic.com/news/expanding-safeguards-ai-research": "2026-12-30T19:50:08.847651+00:00",
+    "https://anthropic.com/news/model-hardware-standard-arm": "2026-12-30T19:50:08.847651+00:00",
+    "https://anthropic.com/news/disrupting-deceptive-recruitment-russia": "2026-12-30T19:50:08.847651+00:00",
+    "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026": "2026-12-30T19:50:08.847651+00:00",
+    "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents": "2026-12-30T19:50:08.847651+00:00",
+    "https://latent.space/p/dailygram": "2026-12-30T19:50:08.847651+00:00",
+    "https://youtube.com/watch?v=04MpTEsSTHE": "2026-12-30T19:50:08.847651+00:00",
+    "https://youtube.com/watch?v=Z4VF2JsL-GU": "2026-12-30T19:50:08.847651+00:00",
+    "https://youtube.com/watch?v=nawYK1_mJ4g": "2026-12-30T19:50:08.847651+00:00",
+    "https://bsky.app/profile/simonwillison.net/post/3n5tzhjogmk2p": "2026-12-30T19:50:08.847651+00:00",
+    "https://bsky.app/profile/emollick.bsky.social/post/3n5ttnvfiw22y": "2026-12-30T19:50:08.847651+00:00",
+    "https://bsky.app/profile/simonwillison.net/post/3n5tifu6ke22y": "2026-12-30T19:50:08.847651+00:00"
   }
 }
