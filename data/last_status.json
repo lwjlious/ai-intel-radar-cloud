@@ -1,0 +1,38 @@
+{
+  "run_id": "20261230-180729",
+  "edition": "manual",
+  "generated_at": "2026-12-30T10:07:29.254908+00:00",
+  "dry_run": false,
+  "cloud_mode": true,
+  "total_fetched": 95,
+  "selected": 15,
+  "primary": 9,
+  "social": 6,
+  "major": 3,
+  "llm_used": false,
+  "obsidian_note_path": "",
+  "agent_feed_latest_path": "",
+  "web_outputs": {
+    "index_html": "/tmp/ai-intel-radar-cloud-init/docs/index.html",
+    "latest_json": "/tmp/ai-intel-radar-cloud-init/docs/data/latest.json",
+    "edition_json": "/tmp/ai-intel-radar-cloud-init/docs/data/2026-12-30-manual-1807.json"
+  },
+  "notifications": [
+    {
+      "channel": "feishu",
+      "status": "disabled"
+    },
+    {
+      "channel": "telegram",
+      "status": "disabled"
+    },
+    {
+      "channel": "wechat",
+      "status": "disabled"
+    },
+    {
+      "channel": "macos_notification",
+      "status": "disabled"
+    }
+  ]
+}

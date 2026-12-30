@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "obsidian_dir": "",
+  "schedule": {
+    "morning": {
+      "enabled": true,
+      "time": "08:30"
+    },
+    "evening": {
+      "enabled": true,
+      "time": "20:30"
+    }
+  },
+  "selection": {
+    "max_items": 15,
+    "primary_ratio": 0.6,
+    "social_ratio": 0.4,
+    "max_per_source": 3,
+    "default_max_age_hours": 96,
+    "major_score_threshold": 8.8,
+    "max_major_items": 3
+  },
+  "llm": {
+    "enabled": true,
+    "base_url": "https://api.deepseek.com/v1",
+    "model": "deepseek-chat",
+    "timeout_sec": 45,
+    "max_candidates": 40
+  },
+  "notifications": {
+    "feishu": {
+      "enabled": false
+    },
+    "telegram": {
+      "enabled": false,
+      "chat_id": ""
+    },
+    "wechat": {
+      "enabled": false,
+      "mode": "wecom_webhook"
+    },
+    "macos_notification": {
+      "enabled": false,
+      "major_only": true
+    }
+  },
+  "storage": {
+    "seen_retention_days": 30,
+    "max_seen_entries": 5000,
+    "max_agent_archive_days": 30,
+    "max_web_history_days": 7,
+    "max_log_bytes": 524288
+  }
+}

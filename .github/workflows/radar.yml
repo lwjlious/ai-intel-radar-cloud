@@ -1,0 +1,120 @@
+name: AI Intel Radar Cloud
+
+on:
+  schedule:
+    # 08:30 Beijing Time (UTC+8) = 00:30 UTC
+    - cron: "30 0 * * *"
+    # 20:30 Beijing Time (UTC+8) = 12:30 UTC
+    - cron: "30 12 * * *"
+  workflow_dispatch:
+    inputs:
+      edition:
+        description: "Digest edition"
+        required: false
+        default: "manual"
+        type: choice
+        options:
+          - manual
+          - morning
+          - evening
+      include_seen:
+        description: "Include recently delivered URLs"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: ai-intel-radar-run
+  cancel-in-progress: false
+
+jobs:
+  collect-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Determine edition & check independent morning/evening toggle
+        id: slot
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          CRON_EXPR: ${{ github.event.schedule }}
+          INPUT_EDITION: ${{ inputs.edition }}
+          MORNING_ENABLED: ${{ vars.MORNING_ENABLED || 'true' }}
+          EVENING_ENABLED: ${{ vars.EVENING_ENABLED || 'true' }}
+        run: |
+          if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
+            EDITION="${INPUT_EDITION:-manual}"
+            SHOULD_RUN="true"
+          elif [ "$CRON_EXPR" = "30 0 * * *" ]; then
+            EDITION="morning"
+            SHOULD_RUN="$MORNING_ENABLED"
+          else
+            EDITION="evening"
+            SHOULD_RUN="$EVENING_ENABLED"
+          fi
+          echo "edition=$EDITION" >> "$GITHUB_OUTPUT"
+          echo "should_run=$SHOULD_RUN" >> "$GITHUB_OUTPUT"
+          echo "Resolved edition=$EDITION should_run=$SHOULD_RUN"
+
+      - name: Setup Python 3.12
+        if: steps.slot.outputs.should_run == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: "requirements.txt"
+
+      - name: Install minimal dependencies
+        if: steps.slot.outputs.should_run == 'true'
+        run: pip install -r requirements.txt
+
+      - name: Run AI Intel Radar (Cloud Mode + Mobile Web App + Multi-Channel Push)
+        if: steps.slot.outputs.should_run == 'true'
+        env:
+          TZ: Asia/Shanghai
+          PYTHONPATH: src
+          AI_INTEL_RADAR_HOME: ${{ github.workspace }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+          LLM_MODEL: ${{ secrets.LLM_MODEL }}
+          FEISHU_WEBHOOK_URL: ${{ secrets.FEISHU_WEBHOOK_URL }}
+          FEISHU_WEBHOOK_SECRET: ${{ secrets.FEISHU_WEBHOOK_SECRET }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          WECHAT_WEBHOOK_URL: ${{ secrets.WECHAT_WEBHOOK_URL }}
+          WECHAT_MODE: ${{ vars.WECHAT_MODE || 'wecom_webhook' }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RADAR_REPO: ${{ github.repository }}
+          RADAR_WEB_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+        run: |
+          EXTRA_FLAGS=""
+          if [ "${{ inputs.include_seen }}" = "true" ]; then
+            EXTRA_FLAGS="--include-seen"
+          fi
+          python -m ai_intel_radar.cli run \
+            --edition "${{ steps.slot.outputs.edition }}" \
+            --cloud-mode \
+            --web-dir docs \
+            --web-url "$RADAR_WEB_URL" \
+            --repo-slug "$RADAR_REPO" \
+            $EXTRA_FLAGS
+
+      - name: Commit updated mobile reader & dedupe state
+        if: steps.slot.outputs.should_run == 'true'
+        run: |
+          git config user.name "ai-intel-radar[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/ data/active_seen.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(radar): update ${{ steps.slot.outputs.edition }} digest ($(date +'%Y-%m-%d %H:%M'))"
+            git push
+          else
+            echo "No changes to commit."
+          fi
