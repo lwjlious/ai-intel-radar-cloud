@@ -1,123 +1,127 @@
 {
   "schema_version": 1,
-  "run_id": "20261231-035007",
-  "edition": "evening",
-  "generated_at": "2026-12-30T19:50:07.197670+00:00",
+  "run_id": "20261231-150148",
+  "edition": "morning",
+  "generated_at": "2026-12-31T07:01:48.822680+00:00",
   "llm_used": false,
   "counts": {
-    "fetched": 94,
-    "after_dedupe": 81,
+    "fetched": 62,
+    "after_dedupe": 44,
     "selected": 15,
     "major": 1,
-    "primary": 9,
-    "social": 6
+    "primary": 11,
+    "social": 4
   },
   "major_events": [
     {
-      "id": "b6b80addde597fa5",
-      "title": "n8n-io/n8n: Fair-code workflow automation platform with native AI capabilities. Combine visual buildin",
-      "zh_title": "n8n-io/n8n: Fair-code workflow automation platform with native AI capabilities. Combine visual buildin",
-      "url": "https://github.com/n8n-io/n8n",
+      "id": "a8e9b2b6d59317e4",
+      "title": "career-ops-hq/career-ops: Open-source AI job search agent and job finder with a shared map of who's hiring: millions",
+      "zh_title": "career-ops-hq/career-ops: Open-source AI job search agent and job finder with a shared map of who's hiring: millions",
+      "url": "https://github.com/career-ops-hq/career-ops",
       "source_id": "github_ai_agents",
       "source_name": "GitHub 热门 AI/Agent 开源项目",
       "bucket": "primary",
       "category": "Agent 与自动化框架",
       "tags": [
-        "工作流"
+        "Agent",
+        "开源工具",
+        "大模型",
+        "编码效率"
       ],
       "score": 10.0,
       "is_major": true,
-      "major_reason": "现象级开源项目（216,059 Star）",
-      "highlight": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.（⭐ 216,059，TypeScript）",
+      "major_reason": "现象级开源项目（91,847 Star）",
+      "highlight": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV,",
       "agent_value": "可直接参考其工具接入、编排思路或现成开源能力，评估是否纳入个人 Agent 体系。",
-      "author": "n8n-io",
-      "published_at": "2026-12-30T19:46:38+00:00",
+      "author": "career-ops-hq",
+      "published_at": "2026-12-31T07:00:28+00:00",
       "metrics": {
-        "stars": 216059,
-        "language": "TypeScript"
+        "stars": 91847,
+        "language": "JavaScript"
       }
     }
   ],
   "primary_sources": [
     {
-      "id": "b6b80addde597fa5",
-      "title": "n8n-io/n8n: Fair-code workflow automation platform with native AI capabilities. Combine visual buildin",
-      "zh_title": "n8n-io/n8n: Fair-code workflow automation platform with native AI capabilities. Combine visual buildin",
-      "url": "https://github.com/n8n-io/n8n",
+      "id": "a8e9b2b6d59317e4",
+      "title": "career-ops-hq/career-ops: Open-source AI job search agent and job finder with a shared map of who's hiring: millions",
+      "zh_title": "career-ops-hq/career-ops: Open-source AI job search agent and job finder with a shared map of who's hiring: millions",
+      "url": "https://github.com/career-ops-hq/career-ops",
       "source_id": "github_ai_agents",
       "source_name": "GitHub 热门 AI/Agent 开源项目",
       "bucket": "primary",
       "category": "Agent 与自动化框架",
       "tags": [
-        "工作流"
+        "Agent",
+        "开源工具",
+        "大模型",
+        "编码效率"
       ],
       "score": 10.0,
       "is_major": true,
-      "major_reason": "现象级开源项目（216,059 Star）",
-      "highlight": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.（⭐ 216,059，TypeScript）",
+      "major_reason": "现象级开源项目（91,847 Star）",
+      "highlight": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV,",
       "agent_value": "可直接参考其工具接入、编排思路或现成开源能力，评估是否纳入个人 Agent 体系。",
-      "author": "n8n-io",
-      "published_at": "2026-12-30T19:46:38+00:00",
+      "author": "career-ops-hq",
+      "published_at": "2026-12-31T07:00:28+00:00",
       "metrics": {
-        "stars": 216059,
-        "language": "TypeScript"
+        "stars": 91847,
+        "language": "JavaScript"
       }
     },
     {
-      "id": "07cecd4d9b0c3078",
-      "title": "milind-soni/OpenMausBot: Open-source Grok Bot alternative with a virtual machine that bots can use",
-      "zh_title": "milind-soni/OpenMausBot: Open-source Grok Bot alternative with a virtual machine that bots can use",
-      "url": "https://github.com/milind-soni/OpenMausBot",
-      "source_id": "github_ai_agents",
-      "source_name": "GitHub 热门 AI/Agent 开源项目",
-      "bucket": "primary",
-      "category": "开源与效率工具",
-      "tags": [
-        "开源工具"
-      ],
-      "score": 10.0,
-      "is_major": false,
-      "major_reason": "",
-      "highlight": "Open-source Grok Bot alternative with a virtual machine that bots can use（⭐ 33,639，TypeScript）",
-      "agent_value": "高潜力提效工具，适合先看开源实现或上手试用，沉淀进日常工作流。",
-      "author": "milind-soni",
-      "published_at": "2026-12-30T19:50:02+00:00",
-      "metrics": {
-        "stars": 33639,
-        "language": "TypeScript"
-      }
-    },
-    {
-      "id": "54d9de24e26bcaab",
-      "title": "tangency-labs/solidcraft: SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web,",
-      "zh_title": "tangency-labs/solidcraft: SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web,",
-      "url": "https://github.com/tangency-labs/solidcraft",
+      "id": "aafd17dd242c357a",
+      "title": "BitterSecurity/Decepticon: Autonomous Hacking Agent for Red Team",
+      "zh_title": "BitterSecurity/Decepticon: Autonomous Hacking Agent for Red Team",
+      "url": "https://github.com/BitterSecurity/Decepticon",
       "source_id": "github_ai_agents",
       "source_name": "GitHub 热门 AI/Agent 开源项目",
       "bucket": "primary",
       "category": "Agent 与自动化框架",
       "tags": [
-        "MCP",
-        "开源工具",
-        "工作流"
+        "Agent"
       ],
       "score": 10.0,
       "is_major": false,
       "major_reason": "",
-      "highlight": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.（⭐ 23,710，Rust）",
+      "highlight": "Autonomous Hacking Agent for Red Team（⭐ 32,466，Python）",
       "agent_value": "可直接参考其工具接入、编排思路或现成开源能力，评估是否纳入个人 Agent 体系。",
-      "author": "tangency-labs",
-      "published_at": "2026-12-30T19:47:51+00:00",
+      "author": "BitterSecurity",
+      "published_at": "2026-12-31T07:00:24+00:00",
       "metrics": {
-        "stars": 23710,
+        "stars": 32466,
+        "language": "Python"
+      }
+    },
+    {
+      "id": "83cad8a917cfd3d2",
+      "title": "lexmount/moli: Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust",
+      "zh_title": "lexmount/moli: Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust",
+      "url": "https://github.com/lexmount/moli",
+      "source_id": "github_ai_agents",
+      "source_name": "GitHub 热门 AI/Agent 开源项目",
+      "bucket": "primary",
+      "category": "Agent 与自动化框架",
+      "tags": [
+        "AI前沿"
+      ],
+      "score": 10.0,
+      "is_major": false,
+      "major_reason": "",
+      "highlight": "Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust（⭐ 25,754，Rust）",
+      "agent_value": "补充前沿趋势与一手工程视角，作为工作方案与长期技术路线的参考素材。",
+      "author": "lexmount",
+      "published_at": "2026-12-31T07:01:04+00:00",
+      "metrics": {
+        "stars": 25754,
         "language": "Rust"
       }
     },
     {
-      "id": "f2d54d11211c18f1",
-      "title": "Expanding our safeguards on AI research",
-      "zh_title": "Expanding our safeguards on AI research",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "id": "f0744f55ed139668",
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "zh_title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
       "source_id": "anthropic_news",
       "source_name": "Anthropic 官方动态",
       "bucket": "primary",
@@ -131,18 +135,18 @@
       "highlight": "Anthropic 官方公告与工程/模型更新。",
       "agent_value": "补充前沿趋势与一手工程视角，作为工作方案与长期技术路线的参考素材。",
       "author": "Anthropic",
-      "published_at": "2026-12-30T19:50:07.197670+00:00",
+      "published_at": "2026-12-31T07:01:48.822680+00:00",
       "metrics": {}
     },
     {
-      "id": "d034fefdf8d3d758",
-      "title": "Advancing the Model Hardware Standard with Arm",
-      "zh_title": "Advancing the Model Hardware Standard with Arm",
-      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "id": "3199f588949a0986",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "zh_title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
       "source_id": "anthropic_news",
       "source_name": "Anthropic 官方动态",
       "bucket": "primary",
-      "category": "旗舰模型与底层突破",
+      "category": "AI 行业与前沿动态",
       "tags": [
         "AI前沿"
       ],
@@ -152,77 +156,14 @@
       "highlight": "Anthropic 官方公告与工程/模型更新。",
       "agent_value": "补充前沿趋势与一手工程视角，作为工作方案与长期技术路线的参考素材。",
       "author": "Anthropic",
-      "published_at": "2026-12-30T19:50:07.197670+00:00",
+      "published_at": "2026-12-31T07:01:48.822680+00:00",
       "metrics": {}
     },
     {
-      "id": "21f1964dd01dfd84",
-      "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
-      "zh_title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
-      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-      "source_id": "anthropic_news",
-      "source_name": "Anthropic 官方动态",
-      "bucket": "primary",
-      "category": "旗舰模型与底层突破",
-      "tags": [
-        "大模型"
-      ],
-      "score": 8.96,
-      "is_major": false,
-      "major_reason": "",
-      "highlight": "Anthropic 官方公告与工程/模型更新。",
-      "agent_value": "关注底层模型能力边界与性价比变化，用于及时更新工作与 Agent 的主力模型选型。",
-      "author": "Anthropic",
-      "published_at": "2026-12-30T19:50:07.197670+00:00",
-      "metrics": {}
-    },
-    {
-      "id": "81a1b9d2846cca3b",
-      "title": "The latest AI news we announced in December 2026",
-      "zh_title": "The latest AI news we announced in December 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-      "source_id": "google_ai_blog",
-      "source_name": "Google AI 官方博客",
-      "bucket": "primary",
-      "category": "旗舰模型与底层突破",
-      "tags": [
-        "大模型"
-      ],
-      "score": 8.27,
-      "is_major": false,
-      "major_reason": "",
-      "highlight": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
-      "agent_value": "关注底层模型能力边界与性价比变化，用于及时更新工作与 Agent 的主力模型选型。",
-      "author": "News from Google Team",
-      "published_at": "2026-12-29T15:00:00+00:00",
-      "metrics": {}
-    },
-    {
-      "id": "d6507d791dba0e2f",
-      "title": "Bringing real-time security oversight to AI agents",
-      "zh_title": "Bringing real-time security oversight to AI agents",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "source_id": "deepmind_blog",
-      "source_name": "Google DeepMind 博客",
-      "bucket": "primary",
-      "category": "Agent 与自动化框架",
-      "tags": [
-        "Agent"
-      ],
-      "score": 7.99,
-      "is_major": false,
-      "major_reason": "",
-      "highlight": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "agent_value": "可直接参考其工具接入、编排思路或现成开源能力，评估是否纳入个人 Agent 体系。",
-      "author": "",
-      "published_at": "2026-12-22T14:02:46+00:00",
-      "metrics": {}
-    },
-    {
-      "id": "82901f9c638f04ea",
-      "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
-      "zh_title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
-      "url": "https://latent.space/p/dailygram/",
+      "id": "abaeeb11f9b697a1",
+      "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+      "zh_title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+      "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
       "source_id": "substack_latent_space",
       "source_name": "Substack · Latent Space (AI Engineer)",
       "bucket": "primary",
@@ -230,109 +171,170 @@
       "tags": [
         "AI前沿"
       ],
-      "score": 7.91,
+      "score": 8.81,
       "is_major": false,
       "major_reason": "",
-      "highlight": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultm",
+      "highlight": "Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of th",
       "agent_value": "补充前沿趋势与一手工程视角，作为工作方案与长期技术路线的参考素材。",
-      "author": "Latent.Space",
-      "published_at": "2026-12-29T21:57:06+00:00",
+      "author": "Basil Chatha",
+      "published_at": "2026-12-30T22:45:31+00:00",
+      "metrics": {}
+    },
+    {
+      "id": "4b147cbbc7b6ad77",
+      "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+      "zh_title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+      "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+      "source_id": "substack_latent_space",
+      "source_name": "Substack · Latent Space (AI Engineer)",
+      "bucket": "primary",
+      "category": "旗舰模型与底层突破",
+      "tags": [
+        "大模型",
+        "多模态"
+      ],
+      "score": 7.87,
+      "is_major": false,
+      "major_reason": "",
+      "highlight": "December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS",
+      "agent_value": "关注底层模型能力边界与性价比变化，用于及时更新工作与 Agent 的主力模型选型。",
+      "author": "swyx .ai",
+      "published_at": "2026-12-31T06:33:49+00:00",
+      "metrics": {}
+    },
+    {
+      "id": "01caf492e981fb55",
+      "title": "Quoting Helen Toner",
+      "zh_title": "Quoting Helen Toner",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "source_id": "simon_willison",
+      "source_name": "Simon Willison (AI 工程一手洞察)",
+      "bucket": "primary",
+      "category": "旗舰模型与底层突破",
+      "tags": [
+        "大模型"
+      ],
+      "score": 7.61,
+      "is_major": false,
+      "major_reason": "",
+      "highlight": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, w",
+      "agent_value": "关注底层模型能力边界与性价比变化，用于及时更新工作与 Agent 的主力模型选型。",
+      "author": "",
+      "published_at": "2026-12-30T12:44:22+00:00",
+      "metrics": {}
+    },
+    {
+      "id": "281f1abae31c1533",
+      "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+      "zh_title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+      "url": "https://latent.space/p/ainews-gemini-4-breach/",
+      "source_id": "substack_latent_space",
+      "source_name": "Substack · Latent Space (AI Engineer)",
+      "bucket": "primary",
+      "category": "AI 行业与前沿动态",
+      "tags": [
+        "AI前沿"
+      ],
+      "score": 7.58,
+      "is_major": false,
+      "major_reason": "",
+      "highlight": "December 29, 2026 — CFP closes tomorrow!",
+      "agent_value": "补充前沿趋势与一手工程视角，作为工作方案与长期技术路线的参考素材。",
+      "author": "swyx .ai",
+      "published_at": "2026-12-30T10:40:07+00:00",
+      "metrics": {}
+    },
+    {
+      "id": "72e6397a17295ffd",
+      "title": "Jarvis",
+      "zh_title": "Jarvis",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "source_id": "simon_willison",
+      "source_name": "Simon Willison (AI 工程一手洞察)",
+      "bucket": "primary",
+      "category": "AI 行业与前沿动态",
+      "tags": [
+        "多模态"
+      ],
+      "score": 7.45,
+      "is_major": false,
+      "major_reason": "",
+      "highlight": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis",
+      "agent_value": "补充前沿趋势与一手工程视角，作为工作方案与长期技术路线的参考素材。",
+      "author": "",
+      "published_at": "2026-12-30T01:28:11+00:00",
+      "metrics": {}
+    },
+    {
+      "id": "b1eac42fc8594b02",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "zh_title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source_id": "deepmind_blog",
+      "source_name": "Google DeepMind 博客",
+      "bucket": "primary",
+      "category": "旗舰模型与底层突破",
+      "tags": [
+        "大模型"
+      ],
+      "score": 7.4,
+      "is_major": false,
+      "major_reason": "",
+      "highlight": "来自 Google DeepMind 博客 的精选动态，建议点开原文了解详情。",
+      "agent_value": "关注底层模型能力边界与性价比变化，用于及时更新工作与 Agent 的主力模型选型。",
+      "author": "",
+      "published_at": "2026-12-27T14:50:31+00:00",
       "metrics": {}
     }
   ],
   "social_sources": [
     {
-      "id": "6f581726d8506a05",
-      "title": "Did Anthropic just kill Rust?",
-      "zh_title": "Did Anthropic just kill Rust?",
-      "url": "https://www.youtube.com/watch?v=04MpTEsSTHE",
-      "source_id": "yt_fireship",
-      "source_name": "YouTube · Fireship",
-      "bucket": "social",
-      "category": "AI 行业与前沿动态",
-      "tags": [
-        "AI前沿"
-      ],
-      "score": 7.68,
-      "is_major": false,
-      "major_reason": "",
-      "highlight": "Anthropic just open-sourced Rattle, a Rust-like programming language built for AI agents that refuses to build your code until it's mathematically proven correct. But is it actuall",
-      "agent_value": "补充前沿趋势与一手工程视角，作为工作方案与长期技术路线的参考素材。",
-      "author": "Fireship",
-      "published_at": "2026-12-21T20:12:46+00:00",
-      "metrics": {}
-    },
-    {
-      "id": "273b72e2da09e4ff",
-      "title": "Anthropic can't track Claude anymore...",
-      "zh_title": "Anthropic can't track Claude anymore...",
-      "url": "https://www.youtube.com/watch?v=Z4VF2JsL-GU",
-      "source_id": "yt_wes_roth",
-      "source_name": "YouTube · Wes Roth (AI 前沿与 Agent)",
-      "bucket": "social",
-      "category": "Agent 与自动化框架",
-      "tags": [
-        "Agent",
-        "大模型",
-        "多模态",
-        "工作流"
-      ],
-      "score": 7.66,
-      "is_major": false,
-      "major_reason": "",
-      "highlight": "METR embedded researchers inside Anthropic and injected 861 realistic rogue-agent attacks into its live production monitoring pipeline. Zero were flagged by human reviewers. In thi",
-      "agent_value": "可直接参考其工具接入、编排思路或现成开源能力，评估是否纳入个人 Agent 体系。",
-      "author": "Wes Roth",
-      "published_at": "2026-12-28T04:57:50+00:00",
-      "metrics": {}
-    },
-    {
-      "id": "1f471f000df12456",
-      "title": "did someone just STEAL Gemini 4...?",
-      "zh_title": "did someone just STEAL Gemini 4...?",
-      "url": "https://www.youtube.com/watch?v=nawYK1_mJ4g",
-      "source_id": "yt_wes_roth",
-      "source_name": "YouTube · Wes Roth (AI 前沿与 Agent)",
+      "id": "17f05ba31fdb20bc",
+      "title": "I've seen both ChatGPT and Claude say things like \"what surprised me most was...\" and I absolutely hate it [co…",
+      "zh_title": "I've seen both ChatGPT and Claude say things like \"what surprised me most was...\" and I absolutely hate it [co…",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n5vxeavfns2z",
+      "source_id": "bsky_simon_willison",
+      "source_name": "Bluesky · Simon Willison 实时动态",
       "bucket": "social",
       "category": "旗舰模型与底层突破",
       "tags": [
         "大模型"
       ],
-      "score": 7.62,
+      "score": 7.72,
       "is_major": false,
       "major_reason": "",
-      "highlight": "Did someone just steal Gemini 4 for Christmas? Google says an attacker obtained \"copies of code\" from Gemini 4 Hydrogen and Gemini 4 Carbon. But there's one word I went looking for",
+      "highlight": "I've seen both ChatGPT and Claude say things like \"what surprised me most was...\" and I absolutely hate it [contains quote post or other embedded content]",
       "agent_value": "关注底层模型能力边界与性价比变化，用于及时更新工作与 Agent 的主力模型选型。",
-      "author": "Wes Roth",
-      "published_at": "2026-12-30T02:07:31+00:00",
+      "author": "",
+      "published_at": "2026-12-30T19:58:00+00:00",
       "metrics": {}
     },
     {
-      "id": "aae56cf9d8f81167",
-      "title": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which i…",
-      "zh_title": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which i…",
-      "url": "https://bsky.app/profile/simonwillison.net/post/3n5tzhjogmk2p",
-      "source_id": "bsky_simon_willison",
-      "source_name": "Bluesky · Simon Willison 实时动态",
+      "id": "f39c5a7f98d278a0",
+      "title": "Less than four years later, I return to the most important question I ever asked an AI: how big does a gorilla…",
+      "zh_title": "Less than four years later, I return to the most important question I ever asked an AI: how big does a gorilla…",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5szj2ztyk2y",
+      "source_id": "bsky_ethan_mollick",
+      "source_name": "Bluesky · Ethan Mollick 实时动态",
       "bucket": "social",
-      "category": "AI 行业与前沿动态",
+      "category": "旗舰模型与底层突破",
       "tags": [
-        "多模态"
+        "大模型"
       ],
-      "score": 7.61,
+      "score": 7.31,
       "is_major": false,
       "major_reason": "",
-      "highlight": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer, is the most Tony Stark Jarvis ",
-      "agent_value": "补充前沿趋势与一手工程视角，作为工作方案与长期技术路线的参考素材。",
+      "highlight": "Less than four years later, I return to the most important question I ever asked an AI: how big does a gorilla need to be to throw a car into space? In 2023, I asked GPT-4 & it sai",
+      "agent_value": "关注底层模型能力边界与性价比变化，用于及时更新工作与 Agent 的主力模型选型。",
       "author": "",
-      "published_at": "2026-12-30T01:30:00+00:00",
+      "published_at": "2026-12-29T15:58:00+00:00",
       "metrics": {}
     },
     {
-      "id": "b5aaa1cae0605e6c",
-      "title": "It is really interesting to consider the gap between what the rest of Microsoft is publicly saying about the f…",
-      "zh_title": "It is really interesting to consider the gap between what the rest of Microsoft is publicly saying about the f…",
-      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5ttnvfiw22y",
+      "id": "ae5cf5c077966e9c",
+      "title": "Gartner put out this very weird Hype Cycle for AI.",
+      "zh_title": "Gartner put out this very weird Hype Cycle for AI.",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5qgtrz6dk2u",
       "source_id": "bsky_ethan_mollick",
       "source_name": "Bluesky · Ethan Mollick 实时动态",
       "bucket": "social",
@@ -340,35 +342,34 @@
       "tags": [
         "AI前沿"
       ],
-      "score": 7.59,
+      "score": 6.95,
       "is_major": false,
       "major_reason": "",
-      "highlight": "It is really interesting to consider the gap between what the rest of Microsoft is publicly saying about the future of AI and these 15 predictions from the CEO of Microsoft AI.",
+      "highlight": "Gartner put out this very weird Hype Cycle for AI. So I asked Astra to see if the Hype Cycle is real. It dug up 32 Gartner charts (1,061 dots!) & compared them to Hacker News cover",
       "agent_value": "补充前沿趋势与一手工程视角，作为工作方案与长期技术路线的参考素材。",
       "author": "",
-      "published_at": "2026-12-29T23:46:00+00:00",
+      "published_at": "2026-12-28T15:19:00+00:00",
       "metrics": {}
     },
     {
-      "id": "3c2d1d826fcba780",
-      "title": "I published a retrospective on my Datasette Advent calendar video project, including some notes on using GPT-6…",
-      "zh_title": "I published a retrospective on my Datasette Advent calendar video project, including some notes on using GPT-6…",
-      "url": "https://bsky.app/profile/simonwillison.net/post/3n5tifu6ke22y",
-      "source_id": "bsky_simon_willison",
-      "source_name": "Bluesky · Simon Willison 实时动态",
+      "id": "467b9809c694d920",
+      "title": "I asked Claude to find and execute an idea for a new game/toy, and after a little back and forth it came up wi…",
+      "zh_title": "I asked Claude to find and execute an idea for a new game/toy, and after a little back and forth it came up wi…",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5ovqbzwnc2m",
+      "source_id": "bsky_ethan_mollick",
+      "source_name": "Bluesky · Ethan Mollick 实时动态",
       "bucket": "social",
       "category": "旗舰模型与底层突破",
       "tags": [
-        "大模型",
-        "多模态"
+        "大模型"
       ],
-      "score": 7.54,
+      "score": 6.74,
       "is_major": false,
       "major_reason": "",
-      "highlight": "I published a retrospective on my Datasette Advent calendar video project, including some notes on using GPT-6.3 Astra and Claude Opus 5.6 for editing video",
+      "highlight": "I asked Claude to find and execute an idea for a new game/toy, and after a little back and forth it came up with \"Worlds inside things,\" which is adorable and a fun way to spend fo",
       "agent_value": "关注底层模型能力边界与性价比变化，用于及时更新工作与 Agent 的主力模型选型。",
       "author": "",
-      "published_at": "2026-12-29T20:25:00+00:00",
+      "published_at": "2026-12-28T00:40:00+00:00",
       "metrics": {}
     }
   ],
@@ -434,7 +435,7 @@
       "source_name": "Simon Willison (AI 工程一手洞察)",
       "bucket": "primary",
       "status": "ok",
-      "fetched_count": 6
+      "fetched_count": 5
     },
     {
       "source_id": "substack_ahead_of_ai",
@@ -475,85 +476,85 @@
       "source_id": "yt_ai_explained",
       "source_name": "YouTube · AI Explained",
       "bucket": "social",
-      "status": "ok",
+      "status": "error",
       "fetched_count": 0
     },
     {
       "source_id": "yt_andrej_karpathy",
       "source_name": "YouTube · Andrej Karpathy",
       "bucket": "social",
-      "status": "ok",
+      "status": "error",
       "fetched_count": 0
     },
     {
       "source_id": "yt_two_minute_papers",
       "source_name": "YouTube · Two Minute Papers",
       "bucket": "social",
-      "status": "ok",
-      "fetched_count": 5
+      "status": "error",
+      "fetched_count": 0
     },
     {
       "source_id": "yt_matthew_berman",
       "source_name": "YouTube · Matthew Berman",
       "bucket": "social",
-      "status": "ok",
-      "fetched_count": 5
+      "status": "error",
+      "fetched_count": 0
     },
     {
       "source_id": "yt_fireship",
       "source_name": "YouTube · Fireship",
       "bucket": "social",
-      "status": "ok",
-      "fetched_count": 2
+      "status": "error",
+      "fetched_count": 0
     },
     {
       "source_id": "yt_yannic_kilcher",
       "source_name": "YouTube · Yannic Kilcher",
       "bucket": "social",
-      "status": "ok",
-      "fetched_count": 2
+      "status": "error",
+      "fetched_count": 0
     },
     {
       "source_id": "yt_matt_wolfe",
       "source_name": "YouTube · Matt Wolfe (AI 工具与热点)",
       "bucket": "social",
-      "status": "ok",
-      "fetched_count": 5
+      "status": "error",
+      "fetched_count": 0
     },
     {
       "source_id": "yt_wes_roth",
       "source_name": "YouTube · Wes Roth (AI 前沿与 Agent)",
       "bucket": "social",
-      "status": "ok",
-      "fetched_count": 5
+      "status": "error",
+      "fetched_count": 0
     },
     {
       "source_id": "yt_indydevdan",
       "source_name": "YouTube · IndyDevDan (Agentic 工程实战)",
       "bucket": "social",
-      "status": "ok",
-      "fetched_count": 2
+      "status": "error",
+      "fetched_count": 0
     },
     {
       "source_id": "yt_sam_witteveen",
       "source_name": "YouTube · Sam Witteveen (Agent 框架实战)",
       "bucket": "social",
-      "status": "ok",
-      "fetched_count": 5
+      "status": "error",
+      "fetched_count": 0
     },
     {
       "source_id": "bsky_simon_willison",
       "source_name": "Bluesky · Simon Willison 实时动态",
       "bucket": "social",
       "status": "ok",
-      "fetched_count": 2
+      "fetched_count": 3
     },
     {
       "source_id": "bsky_ethan_mollick",
       "source_name": "Bluesky · Ethan Mollick 实时动态",
       "bucket": "social",
       "status": "ok",
-      "fetched_count": 7
+      "fetched_count": 6
     },
     {
       "source_id": "bsky_anthropic",

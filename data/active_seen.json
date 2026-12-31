@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T19:50:08.847651+00:00",
-  "count": 31,
+  "updated_at": "2026-12-31T07:01:58.590691+00:00",
+  "count": 46,
   "entries": {
     "https://github.com/NousResearch/hermes-agent": "2026-12-30T10:08:00.628486+00:00",
     "https://github.com/heygen-com/hyperframes": "2026-12-30T10:08:00.628486+00:00",
@@ -33,6 +33,21 @@
     "https://youtube.com/watch?v=nawYK1_mJ4g": "2026-12-30T19:50:08.847651+00:00",
     "https://bsky.app/profile/simonwillison.net/post/3n5tzhjogmk2p": "2026-12-30T19:50:08.847651+00:00",
     "https://bsky.app/profile/emollick.bsky.social/post/3n5ttnvfiw22y": "2026-12-30T19:50:08.847651+00:00",
-    "https://bsky.app/profile/simonwillison.net/post/3n5tifu6ke22y": "2026-12-30T19:50:08.847651+00:00"
+    "https://bsky.app/profile/simonwillison.net/post/3n5tifu6ke22y": "2026-12-30T19:50:08.847651+00:00",
+    "https://github.com/career-ops-hq/career-ops": "2026-12-31T07:01:58.590691+00:00",
+    "https://github.com/BitterSecurity/Decepticon": "2026-12-31T07:01:58.590691+00:00",
+    "https://github.com/lexmount/moli": "2026-12-31T07:01:58.590691+00:00",
+    "https://anthropic.com/news/policy-principles-embedded-evaluators": "2026-12-31T07:01:58.590691+00:00",
+    "https://anthropic.com/news/risk-report-updates": "2026-12-31T07:01:58.590691+00:00",
+    "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure": "2026-12-31T07:01:58.590691+00:00",
+    "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo": "2026-12-31T07:01:58.590691+00:00",
+    "https://bsky.app/profile/simonwillison.net/post/3n5vxeavfns2z": "2026-12-31T07:01:58.590691+00:00",
+    "https://simonwillison.net/2026/Dec/30/helen-toner": "2026-12-31T07:01:58.590691+00:00",
+    "https://latent.space/p/ainews-gemini-4-breach": "2026-12-31T07:01:58.590691+00:00",
+    "https://simonwillison.net/2026/Dec/30/jarvis": "2026-12-31T07:01:58.590691+00:00",
+    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini": "2026-12-31T07:01:58.590691+00:00",
+    "https://bsky.app/profile/emollick.bsky.social/post/3n5szj2ztyk2y": "2026-12-31T07:01:58.590691+00:00",
+    "https://bsky.app/profile/emollick.bsky.social/post/3n5qgtrz6dk2u": "2026-12-31T07:01:58.590691+00:00",
+    "https://bsky.app/profile/emollick.bsky.social/post/3n5ovqbzwnc2m": "2026-12-31T07:01:58.590691+00:00"
   }
 }
