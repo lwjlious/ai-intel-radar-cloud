@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T07:01:58.590691+00:00",
-  "count": 46,
+  "updated_at": "2026-12-31T20:04:45.641460+00:00",
+  "count": 61,
   "entries": {
     "https://github.com/NousResearch/hermes-agent": "2026-12-30T10:08:00.628486+00:00",
     "https://github.com/heygen-com/hyperframes": "2026-12-30T10:08:00.628486+00:00",
@@ -48,6 +48,21 @@
     "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini": "2026-12-31T07:01:58.590691+00:00",
     "https://bsky.app/profile/emollick.bsky.social/post/3n5szj2ztyk2y": "2026-12-31T07:01:58.590691+00:00",
     "https://bsky.app/profile/emollick.bsky.social/post/3n5qgtrz6dk2u": "2026-12-31T07:01:58.590691+00:00",
-    "https://bsky.app/profile/emollick.bsky.social/post/3n5ovqbzwnc2m": "2026-12-31T07:01:58.590691+00:00"
+    "https://bsky.app/profile/emollick.bsky.social/post/3n5ovqbzwnc2m": "2026-12-31T07:01:58.590691+00:00",
+    "https://github.com/anomalyco/opencode": "2026-12-31T20:04:45.641460+00:00",
+    "https://github.com/Ebony-Vinyl/dsh-our-free-model": "2026-12-31T20:04:45.641460+00:00",
+    "https://github.com/openbot-hub/openbot": "2026-12-31T20:04:45.641460+00:00",
+    "https://huggingface.co/blog/agentic-resource-discovery": "2026-12-31T20:04:45.641460+00:00",
+    "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026": "2026-12-31T20:04:45.641460+00:00",
+    "https://youtube.com/shorts/rv4Y7M4uGGs": "2026-12-31T20:04:45.641460+00:00",
+    "https://bsky.app/profile/emollick.bsky.social/post/3n5xgbzzkn22l": "2026-12-31T20:04:45.641460+00:00",
+    "https://producthunt.com/products/0security": "2026-12-31T20:04:45.641460+00:00",
+    "https://youtube.com/watch?v=gUOe-SmydV8": "2026-12-31T20:04:45.641460+00:00",
+    "https://youtube.com/shorts/5Tkm88jI2ZY": "2026-12-31T20:04:45.641460+00:00",
+    "https://youtube.com/watch?v=wcggb08BiX4": "2026-12-31T20:04:45.641460+00:00",
+    "https://youtube.com/watch?v=Au3czL4O4vA": "2026-12-31T20:04:45.641460+00:00",
+    "https://interconnects.ai/p/2026-interconnects-year-in-review": "2026-12-31T20:04:45.641460+00:00",
+    "https://producthunt.com/products/ai-usb-hub": "2026-12-31T20:04:45.641460+00:00",
+    "https://producthunt.com/products/unsloth": "2026-12-31T20:04:45.641460+00:00"
   }
 }
