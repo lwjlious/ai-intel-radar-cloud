@@ -1,0 +1,477 @@
+{
+  "schema_version": 1,
+  "run_id": "20270101-152654",
+  "edition": "morning",
+  "generated_at": "2027-01-01T07:26:54.646113+00:00",
+  "llm_used": false,
+  "counts": {
+    "fetched": 57,
+    "after_dedupe": 23,
+    "selected": 12,
+    "major": 0,
+    "primary": 11,
+    "social": 1
+  },
+  "major_events": [],
+  "primary_sources": [
+    {
+      "id": "dc8691b8b2509a90",
+      "title": "kajisho5/ffmpeg-skill: Video editing for AI agents: say what should change, one call makes it with FFmpeg on your",
+      "zh_title": "kajisho5/ffmpeg-skill: Video editing for AI agents: say what should change, one call makes it with FFmpeg on your",
+      "url": "https://github.com/kajisho5/ffmpeg-skill",
+      "source_id": "github_ai_agents",
+      "source_name": "GitHub 热门 AI/Agent 开源项目",
+      "bucket": "primary",
+      "category": "Agent 与自动化框架",
+      "tags": [
+        "大模型",
+        "编码效率",
+        "多模态"
+      ],
+      "score": 10.0,
+      "is_major": false,
+      "major_reason": "",
+      "highlight": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, C",
+      "agent_value": "高潜力提效工具，适合先看开源实现或上手试用，沉淀进日常工作流。",
+      "author": "kajisho5",
+      "published_at": "2027-01-01T07:23:06+00:00",
+      "metrics": {
+        "stars": 19885,
+        "language": "Rust"
+      }
+    },
+    {
+      "id": "9c1f2c2d577d5662",
+      "title": "OrchestratorInc/agent-orchestrator: Plan, run and supervise fleets of agents from task to merged PR. Desktop (macOS, Windows, ",
+      "zh_title": "OrchestratorInc/agent-orchestrator: Plan, run and supervise fleets of agents from task to merged PR. Desktop (macOS, Windows, ",
+      "url": "https://github.com/OrchestratorInc/agent-orchestrator",
+      "source_id": "github_ai_agents",
+      "source_name": "GitHub 热门 AI/Agent 开源项目",
+      "bucket": "primary",
+      "category": "Agent 与自动化框架",
+      "tags": [
+        "Agent",
+        "大模型",
+        "编码效率"
+      ],
+      "score": 10.0,
+      "is_major": false,
+      "major_reason": "",
+      "highlight": "Plan, run and supervise fleets of agents from task to merged PR. Desktop (macOS, Windows, Linux) + iPhone & Android apps.  Supports Claude Code, Codex & 35+ coding agents.（⭐ 16,377",
+      "agent_value": "可直接参考其工具接入、编排思路或现成开源能力，评估是否纳入个人 Agent 体系。",
+      "author": "OrchestratorInc",
+      "published_at": "2027-01-01T07:23:42+00:00",
+      "metrics": {
+        "stars": 16377,
+        "language": "TypeScript"
+      }
+    },
+    {
+      "id": "c50f97492bc0d555",
+      "title": "elie222/rakazo: Open-source Grok Bot alternative. Choose your own model and sandbox.",
+      "zh_title": "elie222/rakazo: Open-source Grok Bot alternative. Choose your own model and sandbox.",
+      "url": "https://github.com/elie222/rakazo",
+      "source_id": "github_ai_agents",
+      "source_name": "GitHub 热门 AI/Agent 开源项目",
+      "bucket": "primary",
+      "category": "旗舰模型与底层突破",
+      "tags": [
+        "开源工具"
+      ],
+      "score": 10.0,
+      "is_major": false,
+      "major_reason": "",
+      "highlight": "Open-source Grok Bot alternative. Choose your own model and sandbox.（⭐ 12,934，TypeScript）",
+      "agent_value": "高潜力提效工具，适合先看开源实现或上手试用，沉淀进日常工作流。",
+      "author": "elie222",
+      "published_at": "2027-01-01T07:18:17+00:00",
+      "metrics": {
+        "stars": 12934,
+        "language": "TypeScript"
+      }
+    },
+    {
+      "id": "c7ec6d3a062ad468",
+      "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+      "zh_title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+      "url": "https://latent.space/p/ainews-grok-5/",
+      "source_id": "substack_latent_space",
+      "source_name": "Substack · Latent Space (AI Engineer)",
+      "bucket": "primary",
+      "category": "旗舰模型与底层突破",
+      "tags": [
+        "大模型"
+      ],
+      "score": 7.8,
+      "is_major": false,
+      "major_reason": "",
+      "highlight": "December 31, 2026 — Grok 5 takes #1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused?",
+      "agent_value": "关注底层模型能力边界与性价比变化，用于及时更新工作与 Agent 的主力模型选型。",
+      "author": "swyx .ai",
+      "published_at": "2027-01-01T02:03:22+00:00",
+      "metrics": {}
+    },
+    {
+      "id": "6cd0511063065f9d",
+      "title": "Grok 5 and River-1-Base",
+      "zh_title": "Grok 5 and River-1-Base",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "source_id": "simon_willison",
+      "source_name": "Simon Willison (AI 工程一手洞察)",
+      "bucket": "primary",
+      "category": "旗舰模型与底层突破",
+      "tags": [
+        "AI前沿"
+      ],
+      "score": 7.76,
+      "is_major": false,
+      "major_reason": "",
+      "highlight": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier th",
+      "agent_value": "补充前沿趋势与一手工程视角，作为工作方案与长期技术路线的参考素材。",
+      "author": "",
+      "published_at": "2026-12-31T23:33:36+00:00",
+      "metrics": {}
+    },
+    {
+      "id": "8330653de07909a7",
+      "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+      "zh_title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+      "url": "https://latent.space/p/2026-recap/",
+      "source_id": "substack_latent_space",
+      "source_name": "Substack · Latent Space (AI Engineer)",
+      "bucket": "primary",
+      "category": "AI 行业与前沿动态",
+      "tags": [
+        "AI前沿"
+      ],
+      "score": 7.74,
+      "is_major": false,
+      "major_reason": "",
+      "highlight": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then I watched JSConf Iceland from home, wrote up Dan Abramov’s React Suspense demo and Dan shared it. Was",
+      "agent_value": "补充前沿趋势与一手工程视角，作为工作方案与长期技术路线的参考素材。",
+      "author": "Latent.Space",
+      "published_at": "2026-12-31T21:37:40+00:00",
+      "metrics": {}
+    },
+    {
+      "id": "bf71affb62ae2464",
+      "title": "CPM-o Desktop",
+      "zh_title": "CPM-o Desktop",
+      "url": "https://www.producthunt.com/products/minicpm-4-0",
+      "source_id": "producthunt_ai",
+      "source_name": "Product Hunt AI 新品",
+      "bucket": "primary",
+      "category": "Agent 与自动化框架",
+      "tags": [
+        "Agent"
+      ],
+      "score": 6.92,
+      "is_major": false,
+      "major_reason": "",
+      "highlight": "Talk to your AI agent while it works Discussion | Link",
+      "agent_value": "可直接参考其工具接入、编排思路或现成开源能力，评估是否纳入个人 Agent 体系。",
+      "author": "Zac Zuo",
+      "published_at": "2026-12-30T02:56:05+00:00",
+      "metrics": {}
+    },
+    {
+      "id": "29b1ce89d0099016",
+      "title": "Tesser",
+      "zh_title": "Tesser",
+      "url": "https://www.producthunt.com/products/tesser-2",
+      "source_id": "producthunt_ai",
+      "source_name": "Product Hunt AI 新品",
+      "bucket": "primary",
+      "category": "Agent 与自动化框架",
+      "tags": [
+        "Agent",
+        "编码效率"
+      ],
+      "score": 6.85,
+      "is_major": false,
+      "major_reason": "",
+      "highlight": "A cloud machine for every coding agent and worktree Discussion | Link",
+      "agent_value": "可直接参考其工具接入、编排思路或现成开源能力，评估是否纳入个人 Agent 体系。",
+      "author": "Nico Lumma",
+      "published_at": "2026-12-29T21:38:16+00:00",
+      "metrics": {}
+    },
+    {
+      "id": "0ce582409d10f93d",
+      "title": "Endings and Beginnings",
+      "zh_title": "Endings and Beginnings",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "source_id": "simon_willison",
+      "source_name": "Simon Willison (AI 工程一手洞察)",
+      "bucket": "primary",
+      "category": "Agent 与自动化框架",
+      "tags": [
+        "Agent"
+      ],
+      "score": 6.83,
+      "is_major": false,
+      "major_reason": "",
+      "highlight": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I shar",
+      "agent_value": "可直接参考其工具接入、编排思路或现成开源能力，评估是否纳入个人 Agent 体系。",
+      "author": "",
+      "published_at": "2026-12-27T11:54:04+00:00",
+      "metrics": {}
+    },
+    {
+      "id": "0856ee8b55da93ad",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "zh_title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "source_id": "simon_willison",
+      "source_name": "Simon Willison (AI 工程一手洞察)",
+      "bucket": "primary",
+      "category": "AI 行业与前沿动态",
+      "tags": [
+        "编码效率"
+      ],
+      "score": 6.83,
+      "is_major": false,
+      "major_reason": "",
+      "highlight": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my toleranc",
+      "agent_value": "高潜力提效工具，适合先看开源实现或上手试用，沉淀进日常工作流。",
+      "author": "",
+      "published_at": "2026-12-27T10:05:56+00:00",
+      "metrics": {}
+    },
+    {
+      "id": "52870a23ea51deff",
+      "title": "Left on README",
+      "zh_title": "Left on README",
+      "url": "https://www.producthunt.com/products/left-on-readme",
+      "source_id": "producthunt_ai",
+      "source_name": "Product Hunt AI 新品",
+      "bucket": "primary",
+      "category": "AI 行业与前沿动态",
+      "tags": [
+        "编码效率"
+      ],
+      "score": 6.77,
+      "is_major": false,
+      "major_reason": "",
+      "highlight": "See how you treat your coding agents, and what they cost Discussion | Link",
+      "agent_value": "高潜力提效工具，适合先看开源实现或上手试用，沉淀进日常工作流。",
+      "author": "Raj",
+      "published_at": "2026-12-29T16:17:36+00:00",
+      "metrics": {}
+    }
+  ],
+  "social_sources": [
+    {
+      "id": "f0fa2c25b07e76c2",
+      "title": "So what is the term for the moment where, due to some combination of context windows, local attractors, & AI a…",
+      "zh_title": "So what is the term for the moment where, due to some combination of context windows, local attractors, & AI a…",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5ov3lltrk2m",
+      "source_id": "bsky_ethan_mollick",
+      "source_name": "Bluesky · Ethan Mollick 实时动态",
+      "bucket": "social",
+      "category": "旗舰模型与底层突破",
+      "tags": [
+        "AI前沿"
+      ],
+      "score": 6.48,
+      "is_major": false,
+      "major_reason": "",
+      "highlight": "So what is the term for the moment where, due to some combination of context windows, local attractors, & AI ability you end up looping infinitely where asking the model to fix A b",
+      "agent_value": "补充前沿趋势与一手工程视角，作为工作方案与长期技术路线的参考素材。",
+      "author": "",
+      "published_at": "2026-12-28T00:29:00+00:00",
+      "metrics": {}
+    }
+  ],
+  "source_health": [
+    {
+      "source_id": "hn_ai",
+      "source_name": "Hacker News AI 精选",
+      "bucket": "primary",
+      "status": "ok",
+      "fetched_count": 0
+    },
+    {
+      "source_id": "github_ai_agents",
+      "source_name": "GitHub 热门 AI/Agent 开源项目",
+      "bucket": "primary",
+      "status": "ok",
+      "fetched_count": 12
+    },
+    {
+      "source_id": "openai_news",
+      "source_name": "OpenAI 官方动态",
+      "bucket": "primary",
+      "status": "ok",
+      "fetched_count": 0
+    },
+    {
+      "source_id": "anthropic_news",
+      "source_name": "Anthropic 官方动态",
+      "bucket": "primary",
+      "status": "ok",
+      "fetched_count": 8
+    },
+    {
+      "source_id": "google_ai_blog",
+      "source_name": "Google AI 官方博客",
+      "bucket": "primary",
+      "status": "ok",
+      "fetched_count": 2
+    },
+    {
+      "source_id": "deepmind_blog",
+      "source_name": "Google DeepMind 博客",
+      "bucket": "primary",
+      "status": "ok",
+      "fetched_count": 2
+    },
+    {
+      "source_id": "huggingface_blog",
+      "source_name": "Hugging Face 官方博客",
+      "bucket": "primary",
+      "status": "ok",
+      "fetched_count": 1
+    },
+    {
+      "source_id": "producthunt_ai",
+      "source_name": "Product Hunt AI 新品",
+      "bucket": "primary",
+      "status": "ok",
+      "fetched_count": 10
+    },
+    {
+      "source_id": "simon_willison",
+      "source_name": "Simon Willison (AI 工程一手洞察)",
+      "bucket": "primary",
+      "status": "ok",
+      "fetched_count": 6
+    },
+    {
+      "source_id": "substack_ahead_of_ai",
+      "source_name": "Substack · Ahead of AI (Sebastian Raschka)",
+      "bucket": "primary",
+      "status": "ok",
+      "fetched_count": 1
+    },
+    {
+      "source_id": "substack_interconnects",
+      "source_name": "Substack · Interconnects",
+      "bucket": "primary",
+      "status": "ok",
+      "fetched_count": 1
+    },
+    {
+      "source_id": "substack_latent_space",
+      "source_name": "Substack · Latent Space (AI Engineer)",
+      "bucket": "primary",
+      "status": "ok",
+      "fetched_count": 5
+    },
+    {
+      "source_id": "substack_import_ai",
+      "source_name": "Substack · Import AI",
+      "bucket": "primary",
+      "status": "error",
+      "fetched_count": 0
+    },
+    {
+      "source_id": "substack_one_useful_thing",
+      "source_name": "Substack · One Useful Thing",
+      "bucket": "primary",
+      "status": "ok",
+      "fetched_count": 0
+    },
+    {
+      "source_id": "yt_ai_explained",
+      "source_name": "YouTube · AI Explained",
+      "bucket": "social",
+      "status": "error",
+      "fetched_count": 0
+    },
+    {
+      "source_id": "yt_andrej_karpathy",
+      "source_name": "YouTube · Andrej Karpathy",
+      "bucket": "social",
+      "status": "error",
+      "fetched_count": 0
+    },
+    {
+      "source_id": "yt_two_minute_papers",
+      "source_name": "YouTube · Two Minute Papers",
+      "bucket": "social",
+      "status": "error",
+      "fetched_count": 0
+    },
+    {
+      "source_id": "yt_matthew_berman",
+      "source_name": "YouTube · Matthew Berman",
+      "bucket": "social",
+      "status": "error",
+      "fetched_count": 0
+    },
+    {
+      "source_id": "yt_fireship",
+      "source_name": "YouTube · Fireship",
+      "bucket": "social",
+      "status": "error",
+      "fetched_count": 0
+    },
+    {
+      "source_id": "yt_yannic_kilcher",
+      "source_name": "YouTube · Yannic Kilcher",
+      "bucket": "social",
+      "status": "error",
+      "fetched_count": 0
+    },
+    {
+      "source_id": "yt_matt_wolfe",
+      "source_name": "YouTube · Matt Wolfe (AI 工具与热点)",
+      "bucket": "social",
+      "status": "error",
+      "fetched_count": 0
+    },
+    {
+      "source_id": "yt_wes_roth",
+      "source_name": "YouTube · Wes Roth (AI 前沿与 Agent)",
+      "bucket": "social",
+      "status": "error",
+      "fetched_count": 0
+    },
+    {
+      "source_id": "yt_indydevdan",
+      "source_name": "YouTube · IndyDevDan (Agentic 工程实战)",
+      "bucket": "social",
+      "status": "error",
+      "fetched_count": 0
+    },
+    {
+      "source_id": "yt_sam_witteveen",
+      "source_name": "YouTube · Sam Witteveen (Agent 框架实战)",
+      "bucket": "social",
+      "status": "error",
+      "fetched_count": 0
+    },
+    {
+      "source_id": "bsky_simon_willison",
+      "source_name": "Bluesky · Simon Willison 实时动态",
+      "bucket": "social",
+      "status": "ok",
+      "fetched_count": 3
+    },
+    {
+      "source_id": "bsky_ethan_mollick",
+      "source_name": "Bluesky · Ethan Mollick 实时动态",
+      "bucket": "social",
+      "status": "ok",
+      "fetched_count": 6
+    },
+    {
+      "source_id": "bsky_anthropic",
+      "source_name": "Bluesky · Anthropic 官方社媒",
+      "bucket": "social",
+      "status": "ok",
+      "fetched_count": 0
+    }
+  ]
+}

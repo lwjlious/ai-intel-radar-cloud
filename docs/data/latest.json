@@ -1,400 +1,285 @@
 {
   "schema_version": 1,
-  "run_id": "20270101-040444",
-  "edition": "evening",
-  "generated_at": "2026-12-31T20:04:44.361125+00:00",
+  "run_id": "20270101-152654",
+  "edition": "morning",
+  "generated_at": "2027-01-01T07:26:54.646113+00:00",
   "llm_used": false,
   "counts": {
-    "fetched": 93,
-    "after_dedupe": 53,
-    "selected": 15,
-    "major": 2,
-    "primary": 9,
-    "social": 6
+    "fetched": 57,
+    "after_dedupe": 23,
+    "selected": 12,
+    "major": 0,
+    "primary": 11,
+    "social": 1
   },
-  "major_events": [
-    {
-      "id": "9730ce9f3de8bf7e",
-      "title": "anomalyco/opencode: The open source coding agent.",
-      "zh_title": "anomalyco/opencode: The open source coding agent.",
-      "url": "https://github.com/anomalyco/opencode",
-      "source_id": "github_ai_agents",
-      "source_name": "GitHub 热门 AI/Agent 开源项目",
-      "bucket": "primary",
-      "category": "Agent 与自动化框架",
-      "tags": [
-        "Agent",
-        "编码效率"
-      ],
-      "score": 10.0,
-      "is_major": true,
-      "major_reason": "现象级开源项目（238,312 Star）",
-      "highlight": "The open source coding agent.（⭐ 238,312，Rust）",
-      "agent_value": "可直接参考其工具接入、编排思路或现成开源能力，评估是否纳入个人 Agent 体系。",
-      "author": "anomalyco",
-      "published_at": "2026-12-31T20:04:32+00:00",
-      "metrics": {
-        "stars": 238312,
-        "language": "Rust"
-      }
-    },
-    {
-      "id": "4e82b1d769ca3b47",
-      "title": "Ebony-Vinyl/dsh-our-free-model: 无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家",
-      "zh_title": "Ebony-Vinyl/dsh-our-free-model: 无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家",
-      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-      "source_id": "github_ai_agents",
-      "source_name": "GitHub 热门 AI/Agent 开源项目",
-      "bucket": "primary",
-      "category": "Agent 与自动化框架",
-      "tags": [
-        "Agent",
-        "大模型"
-      ],
-      "score": 10.0,
-      "is_major": true,
-      "major_reason": "现象级开源项目（103,790 Star）",
-      "highlight": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能",
-      "agent_value": "可直接参考其工具接入、编排思路或现成开源能力，评估是否纳入个人 Agent 体系。",
-      "author": "Ebony-Vinyl",
-      "published_at": "2026-12-31T19:59:30+00:00",
-      "metrics": {
-        "stars": 103790,
-        "language": "JavaScript"
-      }
-    }
-  ],
+  "major_events": [],
   "primary_sources": [
     {
-      "id": "9730ce9f3de8bf7e",
-      "title": "anomalyco/opencode: The open source coding agent.",
-      "zh_title": "anomalyco/opencode: The open source coding agent.",
-      "url": "https://github.com/anomalyco/opencode",
+      "id": "dc8691b8b2509a90",
+      "title": "kajisho5/ffmpeg-skill: Video editing for AI agents: say what should change, one call makes it with FFmpeg on your",
+      "zh_title": "kajisho5/ffmpeg-skill: Video editing for AI agents: say what should change, one call makes it with FFmpeg on your",
+      "url": "https://github.com/kajisho5/ffmpeg-skill",
       "source_id": "github_ai_agents",
       "source_name": "GitHub 热门 AI/Agent 开源项目",
       "bucket": "primary",
       "category": "Agent 与自动化框架",
       "tags": [
-        "Agent",
-        "编码效率"
+        "大模型",
+        "编码效率",
+        "多模态"
       ],
       "score": 10.0,
-      "is_major": true,
-      "major_reason": "现象级开源项目（238,312 Star）",
-      "highlight": "The open source coding agent.（⭐ 238,312，Rust）",
-      "agent_value": "可直接参考其工具接入、编排思路或现成开源能力，评估是否纳入个人 Agent 体系。",
-      "author": "anomalyco",
-      "published_at": "2026-12-31T20:04:32+00:00",
+      "is_major": false,
+      "major_reason": "",
+      "highlight": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, C",
+      "agent_value": "高潜力提效工具，适合先看开源实现或上手试用，沉淀进日常工作流。",
+      "author": "kajisho5",
+      "published_at": "2027-01-01T07:23:06+00:00",
       "metrics": {
-        "stars": 238312,
+        "stars": 19885,
         "language": "Rust"
       }
     },
     {
-      "id": "4e82b1d769ca3b47",
-      "title": "Ebony-Vinyl/dsh-our-free-model: 无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家",
-      "zh_title": "Ebony-Vinyl/dsh-our-free-model: 无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家",
-      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "id": "9c1f2c2d577d5662",
+      "title": "OrchestratorInc/agent-orchestrator: Plan, run and supervise fleets of agents from task to merged PR. Desktop (macOS, Windows, ",
+      "zh_title": "OrchestratorInc/agent-orchestrator: Plan, run and supervise fleets of agents from task to merged PR. Desktop (macOS, Windows, ",
+      "url": "https://github.com/OrchestratorInc/agent-orchestrator",
       "source_id": "github_ai_agents",
       "source_name": "GitHub 热门 AI/Agent 开源项目",
       "bucket": "primary",
       "category": "Agent 与自动化框架",
       "tags": [
         "Agent",
-        "大模型"
-      ],
-      "score": 10.0,
-      "is_major": true,
-      "major_reason": "现象级开源项目（103,790 Star）",
-      "highlight": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能",
-      "agent_value": "可直接参考其工具接入、编排思路或现成开源能力，评估是否纳入个人 Agent 体系。",
-      "author": "Ebony-Vinyl",
-      "published_at": "2026-12-31T19:59:30+00:00",
-      "metrics": {
-        "stars": 103790,
-        "language": "JavaScript"
-      }
-    },
-    {
-      "id": "8fca079eff0a803e",
-      "title": "openbot-hub/openbot: OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and G",
-      "zh_title": "openbot-hub/openbot: OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and G",
-      "url": "https://github.com/openbot-hub/openbot",
-      "source_id": "github_ai_agents",
-      "source_name": "GitHub 热门 AI/Agent 开源项目",
-      "bucket": "primary",
-      "category": "旗舰模型与底层突破",
-      "tags": [
         "大模型",
         "编码效率"
       ],
       "score": 10.0,
       "is_major": false,
       "major_reason": "",
-      "highlight": "OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.（⭐ 20,815，TypeScript）",
-      "agent_value": "高潜力提效工具，适合先看开源实现或上手试用，沉淀进日常工作流。",
-      "author": "openbot-hub",
-      "published_at": "2026-12-31T20:03:55+00:00",
+      "highlight": "Plan, run and supervise fleets of agents from task to merged PR. Desktop (macOS, Windows, Linux) + iPhone & Android apps.  Supports Claude Code, Codex & 35+ coding agents.（⭐ 16,377",
+      "agent_value": "可直接参考其工具接入、编排思路或现成开源能力，评估是否纳入个人 Agent 体系。",
+      "author": "OrchestratorInc",
+      "published_at": "2027-01-01T07:23:42+00:00",
       "metrics": {
-        "stars": 20815,
+        "stars": 16377,
         "language": "TypeScript"
       }
     },
     {
-      "id": "60608189e121cee3",
-      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "zh_title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "source_id": "huggingface_blog",
-      "source_name": "Hugging Face 官方博客",
+      "id": "c50f97492bc0d555",
+      "title": "elie222/rakazo: Open-source Grok Bot alternative. Choose your own model and sandbox.",
+      "zh_title": "elie222/rakazo: Open-source Grok Bot alternative. Choose your own model and sandbox.",
+      "url": "https://github.com/elie222/rakazo",
+      "source_id": "github_ai_agents",
+      "source_name": "GitHub 热门 AI/Agent 开源项目",
+      "bucket": "primary",
+      "category": "旗舰模型与底层突破",
+      "tags": [
+        "开源工具"
+      ],
+      "score": 10.0,
+      "is_major": false,
+      "major_reason": "",
+      "highlight": "Open-source Grok Bot alternative. Choose your own model and sandbox.（⭐ 12,934，TypeScript）",
+      "agent_value": "高潜力提效工具，适合先看开源实现或上手试用，沉淀进日常工作流。",
+      "author": "elie222",
+      "published_at": "2027-01-01T07:18:17+00:00",
+      "metrics": {
+        "stars": 12934,
+        "language": "TypeScript"
+      }
+    },
+    {
+      "id": "c7ec6d3a062ad468",
+      "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+      "zh_title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+      "url": "https://latent.space/p/ainews-grok-5/",
+      "source_id": "substack_latent_space",
+      "source_name": "Substack · Latent Space (AI Engineer)",
+      "bucket": "primary",
+      "category": "旗舰模型与底层突破",
+      "tags": [
+        "大模型"
+      ],
+      "score": 7.8,
+      "is_major": false,
+      "major_reason": "",
+      "highlight": "December 31, 2026 — Grok 5 takes #1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused?",
+      "agent_value": "关注底层模型能力边界与性价比变化，用于及时更新工作与 Agent 的主力模型选型。",
+      "author": "swyx .ai",
+      "published_at": "2027-01-01T02:03:22+00:00",
+      "metrics": {}
+    },
+    {
+      "id": "6cd0511063065f9d",
+      "title": "Grok 5 and River-1-Base",
+      "zh_title": "Grok 5 and River-1-Base",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "source_id": "simon_willison",
+      "source_name": "Simon Willison (AI 工程一手洞察)",
+      "bucket": "primary",
+      "category": "旗舰模型与底层突破",
+      "tags": [
+        "AI前沿"
+      ],
+      "score": 7.76,
+      "is_major": false,
+      "major_reason": "",
+      "highlight": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier th",
+      "agent_value": "补充前沿趋势与一手工程视角，作为工作方案与长期技术路线的参考素材。",
+      "author": "",
+      "published_at": "2026-12-31T23:33:36+00:00",
+      "metrics": {}
+    },
+    {
+      "id": "8330653de07909a7",
+      "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+      "zh_title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+      "url": "https://latent.space/p/2026-recap/",
+      "source_id": "substack_latent_space",
+      "source_name": "Substack · Latent Space (AI Engineer)",
+      "bucket": "primary",
+      "category": "AI 行业与前沿动态",
+      "tags": [
+        "AI前沿"
+      ],
+      "score": 7.74,
+      "is_major": false,
+      "major_reason": "",
+      "highlight": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then I watched JSConf Iceland from home, wrote up Dan Abramov’s React Suspense demo and Dan shared it. Was",
+      "agent_value": "补充前沿趋势与一手工程视角，作为工作方案与长期技术路线的参考素材。",
+      "author": "Latent.Space",
+      "published_at": "2026-12-31T21:37:40+00:00",
+      "metrics": {}
+    },
+    {
+      "id": "bf71affb62ae2464",
+      "title": "CPM-o Desktop",
+      "zh_title": "CPM-o Desktop",
+      "url": "https://www.producthunt.com/products/minicpm-4-0",
+      "source_id": "producthunt_ai",
+      "source_name": "Product Hunt AI 新品",
       "bucket": "primary",
       "category": "Agent 与自动化框架",
       "tags": [
         "Agent"
       ],
-      "score": 8.21,
+      "score": 6.92,
       "is_major": false,
       "major_reason": "",
-      "highlight": "来自 Hugging Face 官方博客 的精选动态，建议点开原文了解详情。",
+      "highlight": "Talk to your AI agent while it works Discussion | Link",
+      "agent_value": "可直接参考其工具接入、编排思路或现成开源能力，评估是否纳入个人 Agent 体系。",
+      "author": "Zac Zuo",
+      "published_at": "2026-12-30T02:56:05+00:00",
+      "metrics": {}
+    },
+    {
+      "id": "29b1ce89d0099016",
+      "title": "Tesser",
+      "zh_title": "Tesser",
+      "url": "https://www.producthunt.com/products/tesser-2",
+      "source_id": "producthunt_ai",
+      "source_name": "Product Hunt AI 新品",
+      "bucket": "primary",
+      "category": "Agent 与自动化框架",
+      "tags": [
+        "Agent",
+        "编码效率"
+      ],
+      "score": 6.85,
+      "is_major": false,
+      "major_reason": "",
+      "highlight": "A cloud machine for every coding agent and worktree Discussion | Link",
+      "agent_value": "可直接参考其工具接入、编排思路或现成开源能力，评估是否纳入个人 Agent 体系。",
+      "author": "Nico Lumma",
+      "published_at": "2026-12-29T21:38:16+00:00",
+      "metrics": {}
+    },
+    {
+      "id": "0ce582409d10f93d",
+      "title": "Endings and Beginnings",
+      "zh_title": "Endings and Beginnings",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "source_id": "simon_willison",
+      "source_name": "Simon Willison (AI 工程一手洞察)",
+      "bucket": "primary",
+      "category": "Agent 与自动化框架",
+      "tags": [
+        "Agent"
+      ],
+      "score": 6.83,
+      "is_major": false,
+      "major_reason": "",
+      "highlight": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I shar",
       "agent_value": "可直接参考其工具接入、编排思路或现成开源能力，评估是否纳入个人 Agent 体系。",
       "author": "",
-      "published_at": "2026-12-30T00:00:00+00:00",
+      "published_at": "2026-12-27T11:54:04+00:00",
       "metrics": {}
     },
     {
-      "id": "886b4ac58211778e",
-      "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
-      "zh_title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
-      "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
-      "source_id": "substack_ahead_of_ai",
-      "source_name": "Substack · Ahead of AI (Sebastian Raschka)",
+      "id": "0856ee8b55da93ad",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "zh_title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "source_id": "simon_willison",
+      "source_name": "Simon Willison (AI 工程一手洞察)",
       "bucket": "primary",
       "category": "AI 行业与前沿动态",
       "tags": [
-        "AI前沿"
+        "编码效率"
       ],
-      "score": 8.03,
+      "score": 6.83,
       "is_major": false,
       "major_reason": "",
-      "highlight": "A (Mostly) Technical Recap of 2026’s AI Highlights and My Predictions for 2027",
-      "agent_value": "补充前沿趋势与一手工程视角，作为工作方案与长期技术路线的参考素材。",
-      "author": "Sebastian Raschka, PhD",
-      "published_at": "2026-12-31T12:06:14+00:00",
+      "highlight": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my toleranc",
+      "agent_value": "高潜力提效工具，适合先看开源实现或上手试用，沉淀进日常工作流。",
+      "author": "",
+      "published_at": "2026-12-27T10:05:56+00:00",
       "metrics": {}
     },
     {
-      "id": "3fd4ab46d788f871",
-      "title": "0security",
-      "zh_title": "0security",
-      "url": "https://www.producthunt.com/products/0security",
+      "id": "52870a23ea51deff",
+      "title": "Left on README",
+      "zh_title": "Left on README",
+      "url": "https://www.producthunt.com/products/left-on-readme",
       "source_id": "producthunt_ai",
       "source_name": "Product Hunt AI 新品",
       "bucket": "primary",
       "category": "AI 行业与前沿动态",
       "tags": [
-        "AI前沿"
+        "编码效率"
       ],
-      "score": 7.65,
+      "score": 6.77,
       "is_major": false,
       "major_reason": "",
-      "highlight": "Open source AI agents that find and fix security holes Discussion | Link",
-      "agent_value": "补充前沿趋势与一手工程视角，作为工作方案与长期技术路线的参考素材。",
-      "author": "Nico Lumma",
-      "published_at": "2026-12-30T17:01:50+00:00",
-      "metrics": {}
-    },
-    {
-      "id": "d0571bb5fda239ed",
-      "title": "2026 Interconnects year in review",
-      "zh_title": "2026 Interconnects year in review",
-      "url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
-      "source_id": "substack_interconnects",
-      "source_name": "Substack · Interconnects",
-      "bucket": "primary",
-      "category": "AI 行业与前沿动态",
-      "tags": [
-        "AI前沿"
-      ],
-      "score": 7.2,
-      "is_major": false,
-      "major_reason": "",
-      "highlight": "Four years writing every week about AI.",
-      "agent_value": "补充前沿趋势与一手工程视角，作为工作方案与长期技术路线的参考素材。",
-      "author": "Nathan Lambert",
-      "published_at": "2026-12-29T21:40:05+00:00",
-      "metrics": {}
-    },
-    {
-      "id": "0e374a37f390138c",
-      "title": "AI USB Hub",
-      "zh_title": "AI USB Hub",
-      "url": "https://www.producthunt.com/products/ai-usb-hub",
-      "source_id": "producthunt_ai",
-      "source_name": "Product Hunt AI 新品",
-      "bucket": "primary",
-      "category": "Agent 与自动化框架",
-      "tags": [
-        "Agent"
-      ],
-      "score": 7.13,
-      "is_major": false,
-      "major_reason": "",
-      "highlight": "Let your AI agent reboot one USB device at a time Discussion | Link",
-      "agent_value": "可直接参考其工具接入、编排思路或现成开源能力，评估是否纳入个人 Agent 体系。",
-      "author": "Gennadi",
-      "published_at": "2026-12-30T05:44:16+00:00",
-      "metrics": {}
-    },
-    {
-      "id": "ce186fcc54638d7b",
-      "title": "Unsloth Creative Studio",
-      "zh_title": "Unsloth Creative Studio",
-      "url": "https://www.producthunt.com/products/unsloth",
-      "source_id": "producthunt_ai",
-      "source_name": "Product Hunt AI 新品",
-      "bucket": "primary",
-      "category": "AI 行业与前沿动态",
-      "tags": [
-        "多模态"
-      ],
-      "score": 7.11,
-      "is_major": false,
-      "major_reason": "",
-      "highlight": "Create images, video and audio with local AI Discussion | Link",
-      "agent_value": "补充前沿趋势与一手工程视角，作为工作方案与长期技术路线的参考素材。",
-      "author": "Zac Zuo",
-      "published_at": "2026-12-31T04:02:02+00:00",
+      "highlight": "See how you treat your coding agents, and what they cost Discussion | Link",
+      "agent_value": "高潜力提效工具，适合先看开源实现或上手试用，沉淀进日常工作流。",
+      "author": "Raj",
+      "published_at": "2026-12-29T16:17:36+00:00",
       "metrics": {}
     }
   ],
   "social_sources": [
     {
-      "id": "6ba6b3405d7ca4b2",
-      "title": "My Biggest 2027 AI Prediction",
-      "zh_title": "My Biggest 2027 AI Prediction",
-      "url": "https://www.youtube.com/shorts/rv4Y7M4uGGs",
-      "source_id": "yt_matt_wolfe",
-      "source_name": "YouTube · Matt Wolfe (AI 工具与热点)",
-      "bucket": "social",
-      "category": "AI 行业与前沿动态",
-      "tags": [
-        "AI前沿"
-      ],
-      "score": 7.81,
-      "is_major": false,
-      "major_reason": "",
-      "highlight": "Sharing the latest news and advancements in AI Discover More: 🛠️ Explore AI Tools & News: 📰 Weekly Newsletter: Socials: Let’s work together! - Brand, sponsorship & business inquiri",
-      "agent_value": "补充前沿趋势与一手工程视角，作为工作方案与长期技术路线的参考素材。",
-      "author": "Matt Wolfe",
-      "published_at": "2026-12-31T15:00:08+00:00",
-      "metrics": {}
-    },
-    {
-      "id": "354586dce33d999d",
-      "title": "Now, instead of having an idea in the middle of the night and writing it down to hopefully get to later, I jus…",
-      "zh_title": "Now, instead of having an idea in the middle of the night and writing it down to hopefully get to later, I jus…",
-      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5xgbzzkn22l",
+      "id": "f0fa2c25b07e76c2",
+      "title": "So what is the term for the moment where, due to some combination of context windows, local attractors, & AI a…",
+      "zh_title": "So what is the term for the moment where, due to some combination of context windows, local attractors, & AI a…",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5ov3lltrk2m",
       "source_id": "bsky_ethan_mollick",
       "source_name": "Bluesky · Ethan Mollick 实时动态",
       "bucket": "social",
       "category": "旗舰模型与底层突破",
       "tags": [
-        "大模型"
-      ],
-      "score": 7.73,
-      "is_major": false,
-      "major_reason": "",
-      "highlight": "Now, instead of having an idea in the middle of the night and writing it down to hopefully get to later, I just have the AI make it before I wake up Here is a map of every human wh",
-      "agent_value": "关注底层模型能力边界与性价比变化，用于及时更新工作与 Agent 的主力模型选型。",
-      "author": "",
-      "published_at": "2026-12-31T09:58:00+00:00",
-      "metrics": {}
-    },
-    {
-      "id": "6eb6f51486e287f8",
-      "title": "AI News + Vibe Coding Games With Chat",
-      "zh_title": "AI News + Vibe Coding Games With Chat",
-      "url": "https://www.youtube.com/watch?v=gUOe-SmydV8",
-      "source_id": "yt_matt_wolfe",
-      "source_name": "YouTube · Matt Wolfe (AI 工具与热点)",
-      "bucket": "social",
-      "category": "AI 行业与前沿动态",
-      "tags": [
-        "编码效率"
-      ],
-      "score": 7.63,
-      "is_major": false,
-      "major_reason": "",
-      "highlight": "AI News + Vibe Coding Games With Chat Zombie Game: Wolf Simulator:",
-      "agent_value": "高潜力提效工具，适合先看开源实现或上手试用，沉淀进日常工作流。",
-      "author": "Matt Wolfe",
-      "published_at": "2026-12-31T02:40:45+00:00",
-      "metrics": {}
-    },
-    {
-      "id": "6b709894080cfedc",
-      "title": "How I Learned A New Language With AI",
-      "zh_title": "How I Learned A New Language With AI",
-      "url": "https://www.youtube.com/shorts/5Tkm88jI2ZY",
-      "source_id": "yt_matt_wolfe",
-      "source_name": "YouTube · Matt Wolfe (AI 工具与热点)",
-      "bucket": "social",
-      "category": "旗舰模型与底层突破",
-      "tags": [
-        "大模型",
-        "多模态"
-      ],
-      "score": 7.56,
-      "is_major": false,
-      "major_reason": "",
-      "highlight": "I built a virtual restaurant in Mexico to practice speaking Spanish, and the entire experience is powered by @OpenAI new voice model, GPT-Live 1.2. It can now see you or your scree",
-      "agent_value": "关注底层模型能力边界与性价比变化，用于及时更新工作与 Agent 的主力模型选型。",
-      "author": "Matt Wolfe",
-      "published_at": "2026-12-30T22:03:54+00:00",
-      "metrics": {}
-    },
-    {
-      "id": "a5b931f8fdea84f2",
-      "title": "What Anthropic Just Slipped Onto Your Computer",
-      "zh_title": "What Anthropic Just Slipped Onto Your Computer",
-      "url": "https://www.youtube.com/watch?v=wcggb08BiX4",
-      "source_id": "yt_two_minute_papers",
-      "source_name": "YouTube · Two Minute Papers",
-      "bucket": "social",
-      "category": "AI 行业与前沿动态",
-      "tags": [
         "AI前沿"
       ],
-      "score": 7.47,
+      "score": 6.48,
       "is_major": false,
       "major_reason": "",
-      "highlight": "❤️ Check out Lambda here and sign up for their GPU Cloud: Sources: Adam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Ow",
+      "highlight": "So what is the term for the moment where, due to some combination of context windows, local attractors, & AI ability you end up looping infinitely where asking the model to fix A b",
       "agent_value": "补充前沿趋势与一手工程视角，作为工作方案与长期技术路线的参考素材。",
-      "author": "Two Minute Papers",
-      "published_at": "2026-12-31T10:15:08+00:00",
-      "metrics": {}
-    },
-    {
-      "id": "b442f9d76becc128",
-      "title": "Dory 2 - NVIDIA's NEW Looped Transformer",
-      "zh_title": "Dory 2 - NVIDIA's NEW Looped Transformer",
-      "url": "https://www.youtube.com/watch?v=Au3czL4O4vA",
-      "source_id": "yt_sam_witteveen",
-      "source_name": "YouTube · Sam Witteveen (Agent 框架实战)",
-      "bucket": "social",
-      "category": "旗舰模型与底层突破",
-      "tags": [
-        "开源工具",
-        "大模型",
-        "多模态"
-      ],
-      "score": 7.45,
-      "is_major": false,
-      "major_reason": "",
-      "highlight": "In this video I look at the NVIDIA's Nemotron Labs' Dory 2 an fully new version of their 4B Looped Transformer Dory2.0 blog: HF: Related videos Dory 1: 2nd Channel: 🕵️ : Interested",
-      "agent_value": "高潜力提效工具，适合先看开源实现或上手试用，沉淀进日常工作流。",
-      "author": "Sam Witteveen",
-      "published_at": "2026-12-24T14:00:13+00:00",
+      "author": "",
+      "published_at": "2026-12-28T00:29:00+00:00",
       "metrics": {}
     }
   ],
@@ -453,21 +338,21 @@
       "source_name": "Product Hunt AI 新品",
       "bucket": "primary",
       "status": "ok",
-      "fetched_count": 14
+      "fetched_count": 10
     },
     {
       "source_id": "simon_willison",
       "source_name": "Simon Willison (AI 工程一手洞察)",
       "bucket": "primary",
       "status": "ok",
-      "fetched_count": 5
+      "fetched_count": 6
     },
     {
       "source_id": "substack_ahead_of_ai",
       "source_name": "Substack · Ahead of AI (Sebastian Raschka)",
       "bucket": "primary",
       "status": "ok",
-      "fetched_count": 3
+      "fetched_count": 1
     },
     {
       "source_id": "substack_interconnects",
@@ -501,71 +386,71 @@
       "source_id": "yt_ai_explained",
       "source_name": "YouTube · AI Explained",
       "bucket": "social",
-      "status": "ok",
+      "status": "error",
       "fetched_count": 0
     },
     {
       "source_id": "yt_andrej_karpathy",
       "source_name": "YouTube · Andrej Karpathy",
       "bucket": "social",
-      "status": "ok",
+      "status": "error",
       "fetched_count": 0
     },
     {
       "source_id": "yt_two_minute_papers",
       "source_name": "YouTube · Two Minute Papers",
       "bucket": "social",
-      "status": "ok",
-      "fetched_count": 5
+      "status": "error",
+      "fetched_count": 0
     },
     {
       "source_id": "yt_matthew_berman",
       "source_name": "YouTube · Matthew Berman",
       "bucket": "social",
-      "status": "ok",
-      "fetched_count": 5
+      "status": "error",
+      "fetched_count": 0
     },
     {
       "source_id": "yt_fireship",
       "source_name": "YouTube · Fireship",
       "bucket": "social",
-      "status": "ok",
-      "fetched_count": 2
+      "status": "error",
+      "fetched_count": 0
     },
     {
       "source_id": "yt_yannic_kilcher",
       "source_name": "YouTube · Yannic Kilcher",
       "bucket": "social",
-      "status": "ok",
-      "fetched_count": 2
+      "status": "error",
+      "fetched_count": 0
     },
     {
       "source_id": "yt_matt_wolfe",
       "source_name": "YouTube · Matt Wolfe (AI 工具与热点)",
       "bucket": "social",
-      "status": "ok",
-      "fetched_count": 5
+      "status": "error",
+      "fetched_count": 0
     },
     {
       "source_id": "yt_wes_roth",
       "source_name": "YouTube · Wes Roth (AI 前沿与 Agent)",
       "bucket": "social",
-      "status": "ok",
-      "fetched_count": 4
+      "status": "error",
+      "fetched_count": 0
     },
     {
       "source_id": "yt_indydevdan",
       "source_name": "YouTube · IndyDevDan (Agentic 工程实战)",
       "bucket": "social",
-      "status": "ok",
-      "fetched_count": 2
+      "status": "error",
+      "fetched_count": 0
     },
     {
       "source_id": "yt_sam_witteveen",
       "source_name": "YouTube · Sam Witteveen (Agent 框架实战)",
       "bucket": "social",
-      "status": "ok",
-      "fetched_count": 5
+      "status": "error",
+      "fetched_count": 0
     },
     {
       "source_id": "bsky_simon_willison",
@@ -579,7 +464,7 @@
       "source_name": "Bluesky · Ethan Mollick 实时动态",
       "bucket": "social",
       "status": "ok",
-      "fetched_count": 7
+      "fetched_count": 6
     },
     {
       "source_id": "bsky_anthropic",

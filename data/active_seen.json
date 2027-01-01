@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T20:04:45.641460+00:00",
-  "count": 61,
+  "updated_at": "2027-01-01T07:26:55.758249+00:00",
+  "count": 73,
   "entries": {
     "https://github.com/NousResearch/hermes-agent": "2026-12-30T10:08:00.628486+00:00",
     "https://github.com/heygen-com/hyperframes": "2026-12-30T10:08:00.628486+00:00",
@@ -63,6 +63,18 @@
     "https://youtube.com/watch?v=Au3czL4O4vA": "2026-12-31T20:04:45.641460+00:00",
     "https://interconnects.ai/p/2026-interconnects-year-in-review": "2026-12-31T20:04:45.641460+00:00",
     "https://producthunt.com/products/ai-usb-hub": "2026-12-31T20:04:45.641460+00:00",
-    "https://producthunt.com/products/unsloth": "2026-12-31T20:04:45.641460+00:00"
+    "https://producthunt.com/products/unsloth": "2026-12-31T20:04:45.641460+00:00",
+    "https://github.com/kajisho5/ffmpeg-skill": "2027-01-01T07:26:55.758249+00:00",
+    "https://github.com/OrchestratorInc/agent-orchestrator": "2027-01-01T07:26:55.758249+00:00",
+    "https://github.com/elie222/rakazo": "2027-01-01T07:26:55.758249+00:00",
+    "https://latent.space/p/ainews-grok-5": "2027-01-01T07:26:55.758249+00:00",
+    "https://simonwillison.net/2026/Dec/31/grok-5-river-1": "2027-01-01T07:26:55.758249+00:00",
+    "https://latent.space/p/2026-recap": "2027-01-01T07:26:55.758249+00:00",
+    "https://producthunt.com/products/minicpm-4-0": "2027-01-01T07:26:55.758249+00:00",
+    "https://producthunt.com/products/tesser-2": "2027-01-01T07:26:55.758249+00:00",
+    "https://simonwillison.net/2026/Dec/27/endings-and-beginnings": "2027-01-01T07:26:55.758249+00:00",
+    "https://simonwillison.net/2026/Dec/27/hn-51072289": "2027-01-01T07:26:55.758249+00:00",
+    "https://producthunt.com/products/left-on-readme": "2027-01-01T07:26:55.758249+00:00",
+    "https://bsky.app/profile/emollick.bsky.social/post/3n5ov3lltrk2m": "2027-01-01T07:26:55.758249+00:00"
   }
 }
