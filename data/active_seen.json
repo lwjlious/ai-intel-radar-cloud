@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-02T06:55:37.565568+00:00",
-  "count": 97,
+  "updated_at": "2027-01-02T18:39:40.656022+00:00",
+  "count": 111,
   "entries": {
     "https://github.com/NousResearch/hermes-agent": "2026-12-30T10:08:00.628486+00:00",
     "https://github.com/heygen-com/hyperframes": "2026-12-30T10:08:00.628486+00:00",
@@ -99,6 +99,20 @@
     "https://bsky.app/profile/simonwillison.net/post/3n63k2xvaec27": "2027-01-02T06:55:37.565568+00:00",
     "https://producthunt.com/products/lucebox": "2027-01-02T06:55:37.565568+00:00",
     "https://producthunt.com/products/graphify-4": "2027-01-02T06:55:37.565568+00:00",
-    "https://producthunt.com/products/starvessel": "2027-01-02T06:55:37.565568+00:00"
+    "https://producthunt.com/products/starvessel": "2027-01-02T06:55:37.565568+00:00",
+    "https://github.com/garrytan/gstack": "2027-01-02T18:39:40.656022+00:00",
+    "https://github.com/agno-agi/agno": "2027-01-02T18:39:40.656022+00:00",
+    "https://github.com/backnotprop/plannotator": "2027-01-02T18:39:40.656022+00:00",
+    "https://producthunt.com/products/iclare-mail": "2027-01-02T18:39:40.656022+00:00",
+    "https://simonwillison.net/2027/Jan/2/trivial": "2027-01-02T18:39:40.656022+00:00",
+    "https://youtube.com/shorts/TjQP3I74V3Y": "2027-01-02T18:39:40.656022+00:00",
+    "https://bsky.app/profile/emollick.bsky.social/post/3n64rg6at4k2c": "2027-01-02T18:39:40.656022+00:00",
+    "https://producthunt.com/products/memo-20": "2027-01-02T18:39:40.656022+00:00",
+    "https://producthunt.com/products/fluid-8": "2027-01-02T18:39:40.656022+00:00",
+    "https://youtube.com/shorts/hP-C4QbQZMs": "2027-01-02T18:39:40.656022+00:00",
+    "https://youtube.com/watch?v=tkGtlKZieDg": "2027-01-02T18:39:40.656022+00:00",
+    "https://youtube.com/shorts/i7cGwjQCk64": "2027-01-02T18:39:40.656022+00:00",
+    "https://youtube.com/shorts/gizPI5W0L4g": "2027-01-02T18:39:40.656022+00:00",
+    "https://youtube.com/shorts/0m_ksWy_J9c": "2027-01-02T18:39:40.656022+00:00"
   }
 }
