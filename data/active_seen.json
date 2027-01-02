@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T20:16:04.152770+00:00",
-  "count": 88,
+  "updated_at": "2027-01-02T06:55:37.565568+00:00",
+  "count": 97,
   "entries": {
     "https://github.com/NousResearch/hermes-agent": "2026-12-30T10:08:00.628486+00:00",
     "https://github.com/heygen-com/hyperframes": "2026-12-30T10:08:00.628486+00:00",
@@ -90,6 +90,15 @@
     "https://youtube.com/shorts/Oz-04OhYsw0": "2027-01-01T20:16:04.152770+00:00",
     "https://youtube.com/watch?v=X0w_iz7OM_o": "2027-01-01T20:16:04.152770+00:00",
     "https://youtube.com/watch?v=lLYHbagSFko": "2027-01-01T20:16:04.152770+00:00",
-    "https://youtube.com/watch?v=VkgAyJrsYdA": "2027-01-01T20:16:04.152770+00:00"
+    "https://youtube.com/watch?v=VkgAyJrsYdA": "2027-01-01T20:16:04.152770+00:00",
+    "https://github.com/microsoft/ai-agents-for-beginners": "2027-01-02T06:55:37.565568+00:00",
+    "https://github.com/yetone/magpie": "2027-01-02T06:55:37.565568+00:00",
+    "https://github.com/future-agi/future-agi": "2027-01-02T06:55:37.565568+00:00",
+    "https://simonwillison.net/2027/Jan/1/2026-in-llms": "2027-01-02T06:55:37.565568+00:00",
+    "https://magazine.sebastianraschka.com/p/my-ai-predictions-for-2027-283a4756": "2027-01-02T06:55:37.565568+00:00",
+    "https://bsky.app/profile/simonwillison.net/post/3n63k2xvaec27": "2027-01-02T06:55:37.565568+00:00",
+    "https://producthunt.com/products/lucebox": "2027-01-02T06:55:37.565568+00:00",
+    "https://producthunt.com/products/graphify-4": "2027-01-02T06:55:37.565568+00:00",
+    "https://producthunt.com/products/starvessel": "2027-01-02T06:55:37.565568+00:00"
   }
 }
